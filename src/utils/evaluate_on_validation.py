@@ -6,11 +6,7 @@ JSON 안의 growth_stage(정답)와 모델이 예측한 성장 단계를 비교�
 정확도와 클래스별 혼동 현황을 보여줍니다.
 
 사용법:
-    python src/utils/evaluate_on_validation.py \
-        --images_dir "data/raw/tkdcn/2.Validation/원천데이터" \
-        --labels_dir "data/raw/tkdcn/2.Validation/라벨링데이터" \
-        --model "runs/train/digital_twin_yolo/weights/best.pt" \
-        --max_images 300
+    python src/utils/evaluate_on_validation.py --images_dir "data/raw/tkdcn/2.Validation/원천데이터" --labels_dir "data/raw/tkdcn/2.Validation/라벨링데이터" --model "runs/train/digital_twin_yolo/weights/best.pt" --max_images 300
 """
 
 import argparse
